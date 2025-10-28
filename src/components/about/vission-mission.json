@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_about_vission_missions",
+  "info": {
+    "displayName": "VissionMission"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Vission": {
+      "type": "text"
+    },
+    "Mission": {
+      "type": "component",
+      "component": "featured.featured",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

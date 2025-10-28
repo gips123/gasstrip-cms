@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "packages",
+  "info": {
+    "singularName": "package",
+    "pluralName": "packages",
+    "displayName": "Package"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "PackageHero": {
+      "type": "component",
+      "component": "hero.hero",
+      "repeatable": false
+    }
+  }
+}

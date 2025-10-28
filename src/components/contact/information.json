@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_contact_information",
+  "info": {
+    "displayName": "Information"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "text"
+    },
+    "DetailInformation": {
+      "type": "component",
+      "component": "featured.featured",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

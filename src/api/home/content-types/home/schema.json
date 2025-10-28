@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "HomeHero": {
+      "type": "component",
+      "component": "hero.hero",
+      "repeatable": false
+    },
+    "HomeFeatured": {
+      "type": "component",
+      "component": "featured.featured",
+      "repeatable": true
+    },
+    "PopularDestination": {
+      "type": "component",
+      "component": "home.popular",
+      "repeatable": false
+    },
+    "Testimonials": {
+      "type": "component",
+      "component": "home.testimonials",
+      "repeatable": false
+    },
+    "Explore": {
+      "type": "component",
+      "component": "home.explore",
+      "repeatable": false
+    },
+    "Experience": {
+      "type": "component",
+      "component": "home.experience",
+      "repeatable": false
+    }
+  }
+}
