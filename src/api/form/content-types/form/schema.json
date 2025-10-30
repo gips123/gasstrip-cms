@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "forms",
+  "info": {
+    "singularName": "form",
+    "pluralName": "forms",
+    "displayName": "DataFormBooking"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "customer": {
+      "type": "component",
+      "component": "booking.customer",
+      "repeatable": false
+    },
+    "BookingData": {
+      "type": "component",
+      "component": "booking.booking-data",
+      "repeatable": false
+    },
+    "PaymentData": {
+      "type": "component",
+      "component": "booking.payment-data",
+      "repeatable": false
+    }
+  }
+}

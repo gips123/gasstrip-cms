@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_booking_booking_data",
+  "info": {
+    "displayName": "bookingData"
+  },
+  "options": {},
+  "attributes": {
+    "departureDate": {
+      "type": "date"
+    },
+    "returnDate": {
+      "type": "date"
+    },
+    "totalGuest": {
+      "type": "integer"
+    },
+    "specialRequest": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

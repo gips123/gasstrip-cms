@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_booking_customers",
+  "info": {
+    "displayName": "Customer"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "emergencyContact": {
+      "type": "string"
+    },
+    "emergencyForm": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -12,6 +12,46 @@ export interface AboutVissionMission extends Struct.ComponentSchema {
   };
 }
 
+export interface BookingBookingData extends Struct.ComponentSchema {
+  collectionName: 'components_booking_booking_data';
+  info: {
+    displayName: 'bookingData';
+  };
+  attributes: {
+    departureDate: Schema.Attribute.Date;
+    returnDate: Schema.Attribute.Date;
+    specialRequest: Schema.Attribute.Text;
+    totalGuest: Schema.Attribute.Integer;
+  };
+}
+
+export interface BookingCustomer extends Struct.ComponentSchema {
+  collectionName: 'components_booking_customers';
+  info: {
+    displayName: 'Customer';
+  };
+  attributes: {
+    email: Schema.Attribute.Email;
+    emergencyContact: Schema.Attribute.String;
+    emergencyForm: Schema.Attribute.String;
+    name: Schema.Attribute.String;
+    phone: Schema.Attribute.String;
+  };
+}
+
+export interface BookingPaymentData extends Struct.ComponentSchema {
+  collectionName: 'components_booking_payment_data';
+  info: {
+    displayName: 'paymentData';
+  };
+  attributes: {
+    amount: Schema.Attribute.BigInteger;
+    PaymentMethod: Schema.Attribute.String;
+    statusTransaction: Schema.Attribute.String;
+    transactionId: Schema.Attribute.String;
+  };
+}
+
 export interface ContactInformation extends Struct.ComponentSchema {
   collectionName: 'components_contact_information';
   info: {
@@ -114,6 +154,9 @@ declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
       'about.vission-mission': AboutVissionMission;
+      'booking.booking-data': BookingBookingData;
+      'booking.customer': BookingCustomer;
+      'booking.payment-data': BookingPaymentData;
       'contact.information': ContactInformation;
       'featured.featured': FeaturedFeatured;
       'hero.hero': HeroHero;

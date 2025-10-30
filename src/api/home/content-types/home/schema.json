@@ -21,19 +21,9 @@
       "component": "featured.featured",
       "repeatable": true
     },
-    "PopularDestination": {
-      "type": "component",
-      "component": "home.popular",
-      "repeatable": false
-    },
     "Testimonials": {
       "type": "component",
       "component": "home.testimonials",
-      "repeatable": false
-    },
-    "Explore": {
-      "type": "component",
-      "component": "home.explore",
       "repeatable": false
     },
     "Experience": {
