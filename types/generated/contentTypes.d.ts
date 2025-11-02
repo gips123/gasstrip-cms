@@ -487,12 +487,13 @@ export interface ApiContactContact extends Struct.SingleTypeSchema {
   };
 }
 
-export interface ApiFormForm extends Struct.CollectionTypeSchema {
-  collectionName: 'forms';
+export interface ApiDataFormBookingDataFormBooking
+  extends Struct.CollectionTypeSchema {
+  collectionName: 'data_form_bookings';
   info: {
     displayName: 'DataFormBooking';
-    pluralName: 'forms';
-    singularName: 'form';
+    pluralName: 'data-form-bookings';
+    singularName: 'data-form-booking';
   };
   options: {
     draftAndPublish: true;
@@ -502,11 +503,14 @@ export interface ApiFormForm extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    customer: Schema.Attribute.Component<'booking.customer', false>;
+    Customer: Schema.Attribute.Component<'booking.customer', false>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
-    localizations: Schema.Attribute.Relation<'oneToMany', 'api::form.form'> &
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::data-form-booking.data-form-booking'
+    > &
       Schema.Attribute.Private;
-    PaymentData: Schema.Attribute.Component<'booking.payment-data', false>;
+    PaymentMethod: Schema.Attribute.Component<'booking.payment-data', false>;
     publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1082,7 +1086,7 @@ declare module '@strapi/strapi' {
       'admin::user': AdminUser;
       'api::about.about': ApiAboutAbout;
       'api::contact.contact': ApiContactContact;
-      'api::form.form': ApiFormForm;
+      'api::data-form-booking.data-form-booking': ApiDataFormBookingDataFormBooking;
       'api::home.home': ApiHomeHome;
       'api::package.package': ApiPackagePackage;
       'plugin::content-releases.release': PluginContentReleasesRelease;

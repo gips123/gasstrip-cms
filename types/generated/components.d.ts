@@ -19,7 +19,6 @@ export interface BookingBookingData extends Struct.ComponentSchema {
   };
   attributes: {
     departureDate: Schema.Attribute.Date;
-    returnDate: Schema.Attribute.Date;
     specialRequest: Schema.Attribute.Text;
     totalGuest: Schema.Attribute.Integer;
   };

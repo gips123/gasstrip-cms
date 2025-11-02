@@ -8,9 +8,6 @@
     "departureDate": {
       "type": "date"
     },
-    "returnDate": {
-      "type": "date"
-    },
     "totalGuest": {
       "type": "integer"
     },

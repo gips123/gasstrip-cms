@@ -1,9 +1,9 @@
 {
   "kind": "collectionType",
-  "collectionName": "forms",
+  "collectionName": "data_form_bookings",
   "info": {
-    "singularName": "form",
-    "pluralName": "forms",
+    "singularName": "data-form-booking",
+    "pluralName": "data-form-bookings",
     "displayName": "DataFormBooking"
   },
   "options": {
@@ -11,7 +11,7 @@
   },
   "pluginOptions": {},
   "attributes": {
-    "customer": {
+    "Customer": {
       "type": "component",
       "component": "booking.customer",
       "repeatable": false
@@ -21,7 +21,7 @@
       "component": "booking.booking-data",
       "repeatable": false
     },
-    "PaymentData": {
+    "PaymentMethod": {
       "type": "component",
       "component": "booking.payment-data",
       "repeatable": false
