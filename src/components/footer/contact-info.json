@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_footer_contact_infos",
+  "info": {
+    "displayName": "ContactInfo"
+  },
+  "options": {},
+  "attributes": {
+    "Address": {
+      "type": "text"
+    },
+    "Phone": {
+      "type": "string"
+    },
+    "Email": {
+      "type": "string"
+    },
+    "WorkingHours": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

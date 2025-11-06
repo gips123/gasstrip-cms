@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_footer_quick_links",
+  "info": {
+    "displayName": "QuickLinks"
+  },
+  "options": {},
+  "attributes": {
+    "Label": {
+      "type": "string"
+    },
+    "Order": {
+      "type": "integer"
+    },
+    "Href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

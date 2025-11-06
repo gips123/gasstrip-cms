@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_navbar_cta_buttons",
+  "info": {
+    "displayName": "CTAButton"
+  },
+  "options": {},
+  "attributes": {
+    "Label": {
+      "type": "string"
+    },
+    "Href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

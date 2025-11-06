@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_navbar_navbar_logos",
+  "info": {
+    "displayName": "NavbarLogo"
+  },
+  "options": {},
+  "attributes": {
+    "Logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "HomeHref": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

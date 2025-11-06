@@ -74,6 +74,65 @@ export interface FeaturedFeatured extends Struct.ComponentSchema {
   };
 }
 
+export interface FooterCompanyInfo extends Struct.ComponentSchema {
+  collectionName: 'components_footer_company_infos';
+  info: {
+    displayName: 'CompanyInfo';
+  };
+  attributes: {
+    CompanyName: Schema.Attribute.String;
+    Description: Schema.Attribute.Text;
+    Logo: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+  };
+}
+
+export interface FooterContactInfo extends Struct.ComponentSchema {
+  collectionName: 'components_footer_contact_infos';
+  info: {
+    displayName: 'ContactInfo';
+  };
+  attributes: {
+    Address: Schema.Attribute.Text;
+    Email: Schema.Attribute.String;
+    Phone: Schema.Attribute.String;
+    WorkingHours: Schema.Attribute.Text;
+  };
+}
+
+export interface FooterCopyright extends Struct.ComponentSchema {
+  collectionName: 'components_footer_copyrights';
+  info: {
+    displayName: 'Copyright';
+  };
+  attributes: {
+    Text: Schema.Attribute.Text;
+  };
+}
+
+export interface FooterQuickLinks extends Struct.ComponentSchema {
+  collectionName: 'components_footer_quick_links';
+  info: {
+    displayName: 'QuickLinks';
+  };
+  attributes: {
+    Href: Schema.Attribute.String;
+    Label: Schema.Attribute.String;
+    Order: Schema.Attribute.Integer;
+  };
+}
+
+export interface FooterSocialMedia extends Struct.ComponentSchema {
+  collectionName: 'components_footer_social_medias';
+  info: {
+    displayName: 'SocialMedia';
+  };
+  attributes: {
+    Order: Schema.Attribute.Integer;
+    Platform: Schema.Attribute.String;
+    Url: Schema.Attribute.String;
+  };
+}
+
 export interface HeroHero extends Struct.ComponentSchema {
   collectionName: 'components_hero_heroes';
   info: {
@@ -149,6 +208,40 @@ export interface HomeTestimonials extends Struct.ComponentSchema {
   };
 }
 
+export interface NavbarCtaButton extends Struct.ComponentSchema {
+  collectionName: 'components_navbar_cta_buttons';
+  info: {
+    displayName: 'CTAButton';
+  };
+  attributes: {
+    Href: Schema.Attribute.String;
+    Label: Schema.Attribute.String;
+  };
+}
+
+export interface NavbarNavbarItem extends Struct.ComponentSchema {
+  collectionName: 'components_navbar_navbar_items';
+  info: {
+    displayName: 'NavbarItem';
+  };
+  attributes: {
+    Href: Schema.Attribute.String;
+    Label: Schema.Attribute.String;
+    Order: Schema.Attribute.Integer;
+  };
+}
+
+export interface NavbarNavbarLogo extends Struct.ComponentSchema {
+  collectionName: 'components_navbar_navbar_logos';
+  info: {
+    displayName: 'NavbarLogo';
+  };
+  attributes: {
+    HomeHref: Schema.Attribute.String;
+    Logo: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+  };
+}
+
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
@@ -158,11 +251,19 @@ declare module '@strapi/strapi' {
       'booking.payment-data': BookingPaymentData;
       'contact.information': ContactInformation;
       'featured.featured': FeaturedFeatured;
+      'footer.company-info': FooterCompanyInfo;
+      'footer.contact-info': FooterContactInfo;
+      'footer.copyright': FooterCopyright;
+      'footer.quick-links': FooterQuickLinks;
+      'footer.social-media': FooterSocialMedia;
       'hero.hero': HeroHero;
       'home.experience': HomeExperience;
       'home.explore': HomeExplore;
       'home.popular': HomePopular;
       'home.testimonials': HomeTestimonials;
+      'navbar.cta-button': NavbarCtaButton;
+      'navbar.navbar-item': NavbarNavbarItem;
+      'navbar.navbar-logo': NavbarNavbarLogo;
     }
   }
 }

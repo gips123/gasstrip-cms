@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_footer_social_medias",
+  "info": {
+    "displayName": "SocialMedia"
+  },
+  "options": {},
+  "attributes": {
+    "Order": {
+      "type": "integer"
+    },
+    "Platform": {
+      "type": "string"
+    },
+    "Url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

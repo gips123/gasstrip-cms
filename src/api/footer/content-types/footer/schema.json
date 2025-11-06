@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "Footer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "CompanyInfo": {
+      "type": "component",
+      "component": "footer.company-info",
+      "repeatable": false
+    },
+    "QuickLinks": {
+      "type": "component",
+      "component": "footer.quick-links",
+      "repeatable": true
+    },
+    "SocialMedia": {
+      "type": "component",
+      "component": "footer.social-media",
+      "repeatable": true
+    },
+    "Copyright": {
+      "type": "component",
+      "component": "footer.copyright",
+      "repeatable": false
+    }
+  }
+}

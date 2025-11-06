@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_footer_copyrights",
+  "info": {
+    "displayName": "Copyright"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

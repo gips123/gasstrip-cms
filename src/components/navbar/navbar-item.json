@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_navbar_navbar_items",
+  "info": {
+    "displayName": "NavbarItem"
+  },
+  "options": {},
+  "attributes": {
+    "Label": {
+      "type": "string"
+    },
+    "Href": {
+      "type": "string"
+    },
+    "Order": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}
