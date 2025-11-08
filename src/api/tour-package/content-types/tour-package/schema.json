@@ -1,0 +1,120 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tour_packages",
+  "info": {
+    "singularName": "tour-package",
+    "pluralName": "tour-packages",
+    "displayName": "Tour Package",
+    "description": "Collection type for tour packages detail page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "required": true
+    },
+    "Subtitle": {
+      "type": "string"
+    },
+    "Slug": {
+      "type": "uid",
+      "targetField": "Title",
+      "required": true
+    },
+    "Location": {
+      "type": "string",
+      "required": true
+    },
+    "Description": {
+      "type": "richtext",
+      "required": true
+    },
+    "Price": {
+      "type": "decimal",
+      "required": true
+    },
+    "OriginalPrice": {
+      "type": "decimal"
+    },
+    "Discount": {
+      "type": "integer"
+    },
+    "Rating": {
+      "type": "decimal",
+      "default": 0,
+      "min": 0,
+      "max": 5
+    },
+    "TotalReviews": {
+      "type": "integer",
+      "default": 0
+    },
+    "Duration": {
+      "type": "string",
+      "required": true
+    },
+    "GroupSize": {
+      "type": "string",
+      "required": true
+    },
+    "MinGroupSize": {
+      "type": "integer",
+      "default": 1
+    },
+    "MaxGroupSize": {
+      "type": "integer",
+      "default": 8
+    },
+    "HeroSection": {
+      "type": "component",
+      "component": "package.hero-section",
+      "repeatable": false
+    },
+    "Gallery": {
+      "type": "component",
+      "component": "package.gallery-item",
+      "repeatable": true
+    },
+    "Itinerary": {
+      "type": "component",
+      "component": "package.itinerary-day",
+      "repeatable": true
+    },
+    "Inclusion": {
+      "type": "component",
+      "component": "package.inclusion",
+      "repeatable": false
+    },
+    "RelatedPackages": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::tour-package.tour-package"
+    },
+    "IsPopular": {
+      "type": "boolean",
+      "default": false
+    },
+    "IsFeatured": {
+      "type": "boolean",
+      "default": false
+    },
+    "Status": {
+      "type": "enumeration",
+      "default": "Draft",
+      "enum": [
+        "Draft",
+        "Published",
+        "Archived"
+      ]
+    },
+    "reviews": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::review.review",
+      "mappedBy": "tour_package"
+    }
+  }
+}

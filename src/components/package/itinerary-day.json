@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_package_itinerary_days",
+  "info": {
+    "displayName": "Itinerary Day"
+  },
+  "options": {},
+  "attributes": {
+    "Day": {
+      "type": "integer",
+      "required": true
+    },
+    "Title": {
+      "type": "string",
+      "required": true
+    },
+    "Date": {
+      "type": "string"
+    },
+    "Activities": {
+      "type": "component",
+      "repeatable": true,
+      "component": "package.activity"
+    }
+  },
+  "config": {}
+}
+

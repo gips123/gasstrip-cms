@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_package_review_users",
+  "info": {
+    "displayName": "Review User"
+  },
+  "options": {},
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true
+    },
+    "Avatar": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "Location": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
+

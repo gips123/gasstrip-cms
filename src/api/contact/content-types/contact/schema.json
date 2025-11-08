@@ -11,6 +11,11 @@
   },
   "pluginOptions": {},
   "attributes": {
+    "seo": {
+      "type": "component",
+      "component": "seo.seo-metadata",
+      "repeatable": false
+    },
     "ContactHero": {
       "type": "component",
       "component": "hero.hero",

@@ -1,0 +1,51 @@
+{
+  "collectionName": "components_package_reviews",
+  "info": {
+    "displayName": "Review"
+  },
+  "options": {},
+  "attributes": {
+    "Name": {
+      "type": "string"
+    },
+    "Avatar": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Location": {
+      "type": "string"
+    },
+    "Rating": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "Date": {
+      "type": "date",
+      "required": true
+    },
+    "Title": {
+      "type": "string"
+    },
+    "Content": {
+      "type": "text",
+      "required": true
+    },
+    "Helpful": {
+      "type": "integer",
+      "default": 0
+    },
+    "Verified": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "config": {}
+}

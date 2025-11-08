@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_package_exclusion_items",
+  "info": {
+    "displayName": "Exclusion Item"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}
+

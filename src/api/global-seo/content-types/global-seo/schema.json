@@ -1,0 +1,46 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_seos",
+  "info": {
+    "singularName": "global-seo",
+    "pluralName": "global-seos",
+    "displayName": "GlobalSeo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "siteName": {
+      "type": "string"
+    },
+    "defaultTitle": {
+      "type": "string"
+    },
+    "defaultDescription": {
+      "type": "text"
+    },
+    "defaultKeywords": {
+      "type": "json"
+    },
+    "defaultImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "siteUrl": {
+      "type": "string"
+    },
+    "twitterHandle": {
+      "type": "string"
+    },
+    "facebookAppId": {
+      "type": "string"
+    }
+  }
+}

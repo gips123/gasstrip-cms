@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_package_important_notes",
+  "info": {
+    "displayName": "Important Note"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}
+

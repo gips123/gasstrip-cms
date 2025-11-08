@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_package_inclusion_items",
+  "info": {
+    "displayName": "Inclusion Item"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}
+

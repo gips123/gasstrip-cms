@@ -451,6 +451,7 @@ export interface ApiAboutAbout extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     Logo: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'seo.seo-metadata', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -481,6 +482,7 @@ export interface ApiContactContact extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'seo.seo-metadata', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -549,6 +551,43 @@ export interface ApiFooterFooter extends Struct.SingleTypeSchema {
   };
 }
 
+export interface ApiGlobalSeoGlobalSeo extends Struct.SingleTypeSchema {
+  collectionName: 'global_seos';
+  info: {
+    displayName: 'GlobalSeo';
+    pluralName: 'global-seos';
+    singularName: 'global-seo';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    defaultDescription: Schema.Attribute.Text;
+    defaultImage: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    defaultKeywords: Schema.Attribute.JSON;
+    defaultTitle: Schema.Attribute.String;
+    facebookAppId: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::global-seo.global-seo'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    siteName: Schema.Attribute.String;
+    siteUrl: Schema.Attribute.String;
+    twitterHandle: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiHomeHome extends Struct.SingleTypeSchema {
   collectionName: 'homes';
   info: {
@@ -570,6 +609,7 @@ export interface ApiHomeHome extends Struct.SingleTypeSchema {
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::home.home'> &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'seo.seo-metadata', false>;
     Testimonials: Schema.Attribute.Component<'home.testimonials', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -629,6 +669,117 @@ export interface ApiPackagePackage extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     PackageHero: Schema.Attribute.Component<'hero.hero', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'seo.seo-metadata', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiReviewReview extends Struct.CollectionTypeSchema {
+  collectionName: 'reviews';
+  info: {
+    displayName: 'Review';
+    pluralName: 'reviews';
+    singularName: 'review';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    Avatar: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+    Content: Schema.Attribute.Text;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    Date: Schema.Attribute.Date;
+    Email: Schema.Attribute.Email;
+    Helpful: Schema.Attribute.Integer;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::review.review'
+    > &
+      Schema.Attribute.Private;
+    Location: Schema.Attribute.String;
+    Name: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
+    Rating: Schema.Attribute.Integer &
+      Schema.Attribute.SetMinMax<
+        {
+          max: 5;
+        },
+        number
+      >;
+    Title: Schema.Attribute.String;
+    tour_package: Schema.Attribute.Relation<
+      'manyToOne',
+      'api::tour-package.tour-package'
+    >;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    Verified: Schema.Attribute.Boolean;
+  };
+}
+
+export interface ApiTourPackageTourPackage extends Struct.CollectionTypeSchema {
+  collectionName: 'tour_packages';
+  info: {
+    description: 'Collection type for tour packages detail page';
+    displayName: 'Tour Package';
+    pluralName: 'tour-packages';
+    singularName: 'tour-package';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    Description: Schema.Attribute.RichText & Schema.Attribute.Required;
+    Discount: Schema.Attribute.Integer;
+    Duration: Schema.Attribute.String & Schema.Attribute.Required;
+    Gallery: Schema.Attribute.Component<'package.gallery-item', true>;
+    GroupSize: Schema.Attribute.String & Schema.Attribute.Required;
+    HeroSection: Schema.Attribute.Component<'package.hero-section', false>;
+    Inclusion: Schema.Attribute.Component<'package.inclusion', false>;
+    IsFeatured: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
+    IsPopular: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
+    Itinerary: Schema.Attribute.Component<'package.itinerary-day', true>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::tour-package.tour-package'
+    > &
+      Schema.Attribute.Private;
+    Location: Schema.Attribute.String & Schema.Attribute.Required;
+    MaxGroupSize: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<8>;
+    MinGroupSize: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<1>;
+    OriginalPrice: Schema.Attribute.Decimal;
+    Price: Schema.Attribute.Decimal & Schema.Attribute.Required;
+    publishedAt: Schema.Attribute.DateTime;
+    Rating: Schema.Attribute.Decimal &
+      Schema.Attribute.SetMinMax<
+        {
+          max: 5;
+          min: 0;
+        },
+        number
+      > &
+      Schema.Attribute.DefaultTo<0>;
+    RelatedPackages: Schema.Attribute.Relation<
+      'manyToMany',
+      'api::tour-package.tour-package'
+    >;
+    reviews: Schema.Attribute.Relation<'oneToMany', 'api::review.review'>;
+    Slug: Schema.Attribute.UID<'Title'> & Schema.Attribute.Required;
+    Status: Schema.Attribute.Enumeration<['Draft', 'Published', 'Archived']> &
+      Schema.Attribute.DefaultTo<'Draft'>;
+    Subtitle: Schema.Attribute.String;
+    Title: Schema.Attribute.String & Schema.Attribute.Required;
+    TotalReviews: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1149,9 +1300,12 @@ declare module '@strapi/strapi' {
       'api::contact.contact': ApiContactContact;
       'api::data-form-booking.data-form-booking': ApiDataFormBookingDataFormBooking;
       'api::footer.footer': ApiFooterFooter;
+      'api::global-seo.global-seo': ApiGlobalSeoGlobalSeo;
       'api::home.home': ApiHomeHome;
       'api::navbar.navbar': ApiNavbarNavbar;
       'api::package.package': ApiPackagePackage;
+      'api::review.review': ApiReviewReview;
+      'api::tour-package.tour-package': ApiTourPackageTourPackage;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;
       'plugin::i18n.locale': PluginI18NLocale;

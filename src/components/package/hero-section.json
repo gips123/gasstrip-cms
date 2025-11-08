@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_package_hero_sections",
+  "info": {
+    "displayName": "Hero Section"
+  },
+  "options": {},
+  "attributes": {
+    "HeroImages": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "Highlights": {
+      "type": "component",
+      "repeatable": true,
+      "component": "package.highlight"
+    }
+  },
+  "config": {}
+}
+

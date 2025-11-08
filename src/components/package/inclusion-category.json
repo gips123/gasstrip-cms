@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_package_inclusion_categories",
+  "info": {
+    "displayName": "Inclusion Category"
+  },
+  "options": {},
+  "attributes": {
+    "Icon": {
+      "type": "string",
+      "required": true
+    },
+    "Title": {
+      "type": "string",
+      "required": true
+    },
+    "Items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "package.inclusion-item"
+    }
+  },
+  "config": {}
+}
+

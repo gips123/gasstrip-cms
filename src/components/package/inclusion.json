@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_package_inclusions",
+  "info": {
+    "displayName": "Inclusion"
+  },
+  "options": {},
+  "attributes": {
+    "InclusionCategories": {
+      "type": "component",
+      "repeatable": true,
+      "component": "package.inclusion-category"
+    },
+    "Exclusions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "package.exclusion-item"
+    },
+    "ImportantNotes": {
+      "type": "component",
+      "repeatable": true,
+      "component": "package.important-note"
+    }
+  },
+  "config": {}
+}
+

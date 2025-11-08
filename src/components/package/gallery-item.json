@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_package_gallery_items",
+  "info": {
+    "displayName": "Gallery Item"
+  },
+  "options": {},
+  "attributes": {
+    "Order": {
+      "type": "integer",
+      "required": true
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "Title": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "text"
+    },
+    "AltText": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
+
